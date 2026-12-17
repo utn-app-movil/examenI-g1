@@ -1,0 +1,27 @@
+﻿N.º;Prefijo;Estudiante;Branch;PR;Ejecución (15);Funcionalidad (25);Buenas prácticas (10);Total (50);Hallazgo principal;IA trazable
+1;app_;Pablo Agüero;pablo-aguero;#29;13;25;10;48;Sin defectos relevantes;No determinable
+2;vac_;Carlos;Caguirret;#39;13;21;9,5;43,5;"save() devuelve false; edición sin ID";No determinable
+3;lic_;José Andrés;inexistente;—;8;0;0;8;Sin entrega;N/A
+4;med_;Luis Blandón;luis-blandon;#45;13;24;9,5;46,5;Borrado por ID tecleado;No determinable
+5;cli_;C. Bonilla;c-bonilla;#27;13;23;9;45;Regex de cédula jurídica laxa;No determinable
+6;fli_;B. Conejo;b-conejo;#26;13;21,5;8,5;43;Delete comentado con falso éxito;No determinable
+7;rent_;Yordi;yordi;#40;13;25;8,5;46,5;Mensajes literales en inglés;No determinable
+8;eve_;Isaac;isaac;#34;13;21;2,5;36,5;Sin ViewModel, sin MemoryManager, sin Identifier;No determinable
+9;pha_;Jeremy;JeremyDlg;#49;13;23,5;9,5;46;Borrado por ID tecleado;No determinable
+10;recru_;Mario;mario;#32;13;25;10;48;Sin defectos relevantes;No determinable
+11;bid_;Krystal;krystal;#47;13;25;9,5;47,5;IDs sin prefijo;No determinable
+12;sin_;Esmeralda;esmeralda;#41;13;22;9;44;Una transferencia por persona;No determinable
+13;pay_;Sharon;sharon;#31;13;24;9;46;object como ViewModel;No determinable
+14;inv_;Bryan;bryan;#38;13;25;10;48;Formulario sin etiquetas (obs.);No determinable
+15;ship_;María;maria;#37;13;25;9,5;47,5;IDs sin prefijo;No determinable
+16;lib_;F. Quirós;f-quiros;#44;13;24,5;9;46,5;Literales nuevos en el layout;No determinable
+17;exch_;Yul Reyes;yul-reyes;#30;13;23;9,5;45,5;Cálculo ignora la dirección del cambio;No determinable
+18;train_;JP Ríos;jp-rios;#43;13;24,5;9,5;47;Email sin validar;No determinable
+19;notif_;Nailea;nailea;#33;13;22;9,5;44,5;Destinatarios no obligatorios;No determinable
+20;dash_;Kristel;kristel;#48;13;24;9;46;"Falta el campo ""día""";No determinable
+21;payen_;Allen;allen;#28;13;23;7;43;"Fechas y montos sin validar; literales en español";No determinable
+22;mark_;Diana;diana;#36;13;24;9,5;46,5;Un responsable = una campaña;No determinable
+23;ens_;Jimena;jimena;#35;13;25;8,5;46,5;Fechas como String;No determinable
+24;veh_;Saray;saray;#42;13;23;9;45;Botón Eliminar sin listener;No determinable
+25;prod_;Jordan;Jordan;sin PR;13;21,5;8,5;43;"Datos del encargado se pierden; sin PR";≥ 26 % de líneas del commit (artefacto de agente)
+26;wat_;No asignado;;—;—;—;—;N/A;Sin asignación;N/A
